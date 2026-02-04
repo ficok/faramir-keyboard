@@ -1,0 +1,12 @@
+file_format: "1"
+id: faramir
+name: faramir
+type: shield
+url: 
+requires: [pro_micro]
+exposes: []
+features:
+  - keys
+siblings:
+  - faramir_left
+  - faramir_right

@@ -1,0 +1,16 @@
+#include "faramir.dtsi"
+
+/* Columns for right half (BLE/peripheral) */
+&kscan0 {
+    col-gpios = 
+        <&pro_micro 10 GPIO_ACTIVE_HIGH>,  /* inner */
+        <&pro_micro 14 GPIO_ACTIVE_HIGH>,  /* index */
+        <&pro_micro 19 GPIO_ACTIVE_HIGH>,  /* middle */ 
+        <&pro_micro 20 GPIO_ACTIVE_HIGH>,  /* ring */
+        <&pro_micro 21 GPIO_ACTIVE_HIGH>;  /* pinky */
+};
+
+/* Right half matrix transform offset = number of columns in left half */
+&default_transform {
+    col-offset = <5>;
+};

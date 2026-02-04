@@ -1,0 +1,16 @@
+#include "faramir.dtsi"
+
+/* Columns for left half (USB/central) */
+&kscan0 {
+    col-gpios =
+        <&pro_micro 21 GPIO_ACTIVE_HIGH>,  /* inner, 4 */
+        <&pro_micro 20 GPIO_ACTIVE_HIGH>,  /* index, 3 */
+        <&pro_micro 19 GPIO_ACTIVE_HIGH>,  /* middle, 2  */ 
+        <&pro_micro 14 GPIO_ACTIVE_HIGH>,  /* ring, 1 */
+        <&pro_micro 10 GPIO_ACTIVE_HIGH>;  /* pinky, 0 */
+};
+
+/* Left half matrix transform offset */
+&default_transform {
+    col-offset = <0>;
+};
