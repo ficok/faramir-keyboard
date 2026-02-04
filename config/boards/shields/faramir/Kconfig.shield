@@ -1,5 +1,5 @@
-config SHIELD_MY_KEYBOARD_LEFT
+config SHIELD_FARAMIR_LEFT
     def_bool $(shields_list_contains,faramir_left)
 
-config SHIELD_MY_KEYBOARD_RIGHT
+config SHIELD_FARAMIR_RIGHT
     def_bool $(shields_list_contains,faramir_right)
