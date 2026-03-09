@@ -19,7 +19,7 @@
                 &kp A    &kp S     &kp D     &kp F     &kp G      &kp H     &kp J   &kp K     &kp L     &kp SEMI
                 &kp Z    &kp X     &kp C     &kp V     &kp B      &kp N     &kp M   &kp COMMA &kp DOT   &kp DQT
                 &kp EXCL &kp COLON &kp LSHFT &mo NAV   &mo NUM    &kp SPACE &mo ITP &kp LALT  &kp SEMI  &kp QMARK
-                                   &kp TAB   &kp LCTRL &kp LGUI   &kp ENTER &kp DEL &kp BSPC
+                                   &kp LGUI  &kp LCTRL &kp TAB    &kp ENTER &kp DEL &kp BSPC
             >;
         };
         
